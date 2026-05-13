@@ -1,0 +1,66 @@
+@use "../../../../styles/variables" as *;
+
+.button {
+  position: fixed;
+  right: $spacing-lg;
+  bottom: $spacing-lg;
+  z-index: 900;
+  border: none;
+  border-radius: $radius-full;
+  background: #1fa855;
+  color: $color-white;
+  text-decoration: none;
+  box-shadow: 0 12px 28px rgba(16, 88, 46, 0.35);
+  padding: $spacing-sm $spacing-md;
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-xs;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  transition: all $transition-fast;
+  animation: softPulse 2.8s ease-out infinite;
+
+  &:hover {
+    background: #168747;
+    transform: translateY(-2px);
+  }
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+
+  svg {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.label {
+  display: inline-flex;
+}
+
+@keyframes softPulse {
+  0%,
+  100% {
+    box-shadow: 0 12px 28px rgba(16, 88, 46, 0.35);
+  }
+
+  50% {
+    box-shadow: 0 14px 34px rgba(16, 88, 46, 0.5);
+  }
+}
+
+@media (max-width: 768px) {
+  .button {
+    right: $spacing-md;
+    bottom: $spacing-md;
+    padding: $spacing-sm;
+  }
+
+  .label {
+    display: none;
+  }
+}
+

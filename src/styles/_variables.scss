@@ -1,0 +1,48 @@
+// Typography
+$font-display: "Space Grotesk", sans-serif;
+$font-body: "Manrope", sans-serif;
+
+// Brand Colors (from Yunta Mates logo)
+$color-sage-primary: #6b7f6e; // Verde sage del logo
+$color-sage-dark: #576659; // Verde sage oscuro (hover/contraste)
+$color-sage-light: #8b9e8d; // Verde sage claro
+$color-cream: #f5f3ee; // Crema/beige backgrounds
+$color-cream-dark: #ebe8e0; // Crema oscuro
+$color-white: #ffffff; // Blanco puro
+$color-black: #2d2d2d; // Negro principal
+$color-gray: #666666; // Gris textos secundarios
+$color-gray-light: #cccccc; // Gris bordes
+$color-accent-orange: #e67e50; // Naranja para CTAs y destacados
+$color-accent-orange-dark: #d96b3a; // Naranja oscuro (hover)
+$color-danger: #d84545; // Rojo para alertas
+
+// Semantic Colors (based on brand)
+$color-bg: $color-cream;
+$color-surface: $color-white;
+$color-ink: $color-black;
+$color-accent: $color-sage-primary;
+$color-border: $color-gray-light;
+
+// Shadows
+$shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+$shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+// Border Radius
+$radius-sm: 6px;
+$radius-md: 12px;
+$radius-lg: 16px;
+$radius-full: 9999px;
+
+// Spacing Scale
+$spacing-xs: 8px;
+$spacing-sm: 12px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-2xl: 48px;
+
+// Transitions
+$transition-fast: 150ms ease;
+$transition-base: 250ms ease;
+$transition-slow: 350ms ease;

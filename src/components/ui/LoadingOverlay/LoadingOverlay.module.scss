@@ -1,0 +1,38 @@
+@use "../../../styles/variables" as *;
+
+.fullscreen,
+.inline {
+  display: grid;
+  place-items: center;
+  gap: 0.7rem;
+  color: $color-sage-dark;
+
+  p {
+    margin: 0;
+    font-weight: 700;
+  }
+}
+
+.fullscreen {
+  min-height: 100dvh;
+  background: $color-bg;
+}
+
+.inline {
+  min-height: 220px;
+}
+
+.spinner {
+  width: 34px;
+  height: 34px;
+  border: 3px solid rgba(107, 127, 110, 0.2);
+  border-top-color: $color-sage-primary;
+  border-radius: 999px;
+  animation: spin 0.78s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

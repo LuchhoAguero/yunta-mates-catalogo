@@ -1,0 +1,132 @@
+@use "../../../../styles/variables" as *;
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(145deg, $color-sage-primary 0%, $color-sage-dark 100%);
+  padding: $spacing-2xl $spacing-lg $spacing-xl;
+}
+
+.heroGlow {
+  position: absolute;
+  inset: auto -15% -55% auto;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: $spacing-sm;
+  position: relative;
+  z-index: 1;
+}
+
+.logo {
+  width: clamp(108px, 14vw, 148px);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  object-fit: cover;
+  box-shadow: $shadow-lg;
+  background: $color-cream;
+}
+
+.title {
+  margin: 0;
+  color: $color-white;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.1;
+}
+
+.subtitle {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 680px;
+  font-size: clamp(1rem, 2vw, 1.125rem);
+}
+
+.kicker {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.searchWrap {
+  width: min(620px, 100%);
+  margin-top: $spacing-sm;
+  position: relative;
+}
+
+.searchIcon {
+  position: absolute;
+  left: $spacing-md;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  transform: translateY(-50%);
+  color: $color-gray;
+  pointer-events: none;
+}
+
+.searchInput {
+  width: 100%;
+  border: 2px solid transparent;
+  border-radius: $radius-full;
+  background: $color-white;
+  color: $color-black;
+  box-shadow: $shadow-lg;
+  padding: $spacing-md $spacing-2xl $spacing-md 48px;
+  transition: all $transition-fast;
+
+  &::placeholder {
+    color: $color-gray;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: $color-accent-orange;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 24px rgba(230, 126, 80, 0.22);
+  }
+}
+
+.searchClear {
+  position: absolute;
+  top: 50%;
+  right: $spacing-sm;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: none;
+  background: $color-cream-dark;
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: all $transition-fast;
+
+  &:hover {
+    background: $color-sage-primary;
+    color: $color-white;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: $spacing-xl $spacing-md $spacing-lg;
+  }
+}
+

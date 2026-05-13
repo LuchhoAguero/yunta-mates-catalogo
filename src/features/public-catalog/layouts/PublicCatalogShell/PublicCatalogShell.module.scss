@@ -1,0 +1,127 @@
+@use "../../../../styles/variables" as *;
+
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 110;
+  backdrop-filter: blur(8px);
+  background: rgba(245, 243, 238, 0.88);
+  border-bottom: 1px solid rgba(107, 127, 110, 0.18);
+}
+
+.headerContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: $spacing-sm $spacing-lg;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-md;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-sm;
+  color: $color-black;
+  text-decoration: none;
+
+  img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid rgba(107, 127, 110, 0.32);
+    background: $color-white;
+  }
+
+  strong {
+    display: block;
+    font-family: $font-display;
+    line-height: 1.1;
+    font-size: 1rem;
+  }
+
+  span {
+    display: block;
+    font-size: 0.75rem;
+    color: $color-gray;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+  }
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: $spacing-xs;
+
+  a {
+    text-decoration: none;
+    color: $color-sage-dark;
+    border: 1px solid rgba(107, 127, 110, 0.24);
+    border-radius: $radius-full;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 0.36rem 0.7rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    transition: all $transition-fast;
+
+    &:hover {
+      border-color: $color-sage-primary;
+      color: $color-sage-primary;
+      background: $color-white;
+      transform: translateY(-1px);
+    }
+  }
+}
+
+.content {
+  flex: 1;
+}
+
+.footer {
+  border-top: 1px solid rgba(107, 127, 110, 0.2);
+  background: linear-gradient(135deg, $color-cream-dark 0%, $color-cream 100%);
+}
+
+.footerContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: $spacing-md $spacing-lg $spacing-lg;
+  display: flex;
+  justify-content: space-between;
+  gap: $spacing-md;
+  color: $color-gray;
+  font-size: 0.875rem;
+
+  p {
+    margin: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .headerContent {
+    padding: $spacing-sm $spacing-md;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav {
+    width: 100%;
+  }
+
+  .footerContent {
+    padding: $spacing-md;
+    flex-direction: column;
+    font-size: 0.8125rem;
+  }
+}
+

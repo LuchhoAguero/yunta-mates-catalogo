@@ -1,0 +1,95 @@
+@use "../../../styles/variables" as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.1;
+  cursor: pointer;
+  transition:
+    background $transition-fast,
+    border-color $transition-fast,
+    color $transition-fast,
+    transform $transition-fast;
+
+  &:hover:not(:disabled) {
+    transform: translateY(-1px);
+  }
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(107, 127, 110, 0.24);
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.62;
+  }
+}
+
+.variant-primary {
+  background: $color-accent;
+  border-color: $color-accent;
+  color: $color-white;
+
+  &:hover:not(:disabled) {
+    background: $color-sage-dark;
+    border-color: $color-sage-dark;
+  }
+}
+
+.variant-secondary {
+  background: $color-white;
+  border-color: $color-border;
+  color: $color-ink;
+
+  &:hover:not(:disabled) {
+    border-color: $color-sage-primary;
+    color: $color-sage-dark;
+    background: rgba(107, 127, 110, 0.06);
+  }
+}
+
+.variant-danger {
+  background: $color-danger;
+  border-color: $color-danger;
+  color: $color-white;
+
+  &:hover:not(:disabled) {
+    background: #b73737;
+    border-color: #b73737;
+  }
+}
+
+.variant-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: $color-ink;
+
+  &:hover:not(:disabled) {
+    background: rgba(45, 45, 45, 0.06);
+  }
+}
+
+.size-sm {
+  min-height: 32px;
+  padding: 0.35rem 0.62rem;
+  font-size: 0.85rem;
+}
+
+.size-md {
+  min-height: 40px;
+  padding: 0.55rem 0.82rem;
+  font-size: 0.95rem;
+}
+
+.size-lg {
+  min-height: 46px;
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+}

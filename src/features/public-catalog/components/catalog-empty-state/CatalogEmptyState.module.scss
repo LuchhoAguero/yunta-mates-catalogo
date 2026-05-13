@@ -1,0 +1,46 @@
+@use "../../../../styles/variables" as *;
+
+.emptyState {
+  max-width: 560px;
+  margin: 0 auto;
+  text-align: center;
+  padding: $spacing-2xl 0;
+}
+
+.emptyIcon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto $spacing-lg;
+  color: $color-gray-light;
+  stroke-width: 2;
+}
+
+h2 {
+  margin: 0 0 $spacing-sm;
+  color: $color-sage-dark;
+  font-size: 1.5rem;
+}
+
+p {
+  margin: 0 0 $spacing-lg;
+  color: $color-gray;
+}
+
+.button {
+  border: none;
+  border-radius: $radius-full;
+  background: $color-sage-primary;
+  color: $color-white;
+  padding: $spacing-md $spacing-xl;
+  cursor: pointer;
+  box-shadow: $shadow-md;
+  font-weight: 600;
+  transition: all $transition-fast;
+
+  &:hover {
+    background: $color-sage-dark;
+    transform: translateY(-1px);
+    box-shadow: $shadow-lg;
+  }
+}
+

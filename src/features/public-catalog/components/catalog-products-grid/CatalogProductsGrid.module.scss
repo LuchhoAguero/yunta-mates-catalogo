@@ -1,0 +1,47 @@
+@use "../../../../styles/variables" as *;
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: $spacing-lg;
+}
+
+.errorBanner {
+  margin-bottom: $spacing-lg;
+
+  p {
+    margin: 0;
+    padding: $spacing-md $spacing-lg;
+    background: rgba(216, 69, 69, 0.1);
+    border-left: 4px solid $color-danger;
+    border-radius: $radius-md;
+    color: $color-danger;
+    font-weight: 600;
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: $spacing-md;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1025px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1400px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+

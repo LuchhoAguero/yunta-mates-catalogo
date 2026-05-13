@@ -1,0 +1,24 @@
+@use "../../../../styles/variables" as *;
+
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, $color-cream 0%, $color-white 100%);
+  padding-bottom: $spacing-2xl;
+}
+
+.section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 $spacing-lg;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding-bottom: 108px;
+  }
+
+  .section {
+    padding: 0 $spacing-md;
+  }
+}
+

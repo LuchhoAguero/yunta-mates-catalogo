@@ -1,0 +1,30 @@
+@use "./variables" as *;
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: $font-body;
+  color: $color-ink;
+  line-height: 1.45;
+  background:
+    radial-gradient(circle at 10% -10%, rgba(9, 19, 31, 0.11) 0, transparent 40%),
+    radial-gradient(circle at 100% 100%, rgba(112, 134, 111, 0.18) 0, transparent 42%),
+    $color-bg;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+h1,
+h2,
+h3 {
+  font-family: $font-display;
+  letter-spacing: -0.02em;
+}

@@ -1,0 +1,216 @@
+@use "../../../../styles/variables" as *;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  z-index: 30;
+}
+
+.modal {
+  width: min(940px, 100%);
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+  background: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-bottom: 0.85rem;
+
+  h2 {
+    margin: 0;
+  }
+
+  button {
+    border: 1px solid $color-border;
+    background: #fff;
+    border-radius: 8px;
+    padding: 0.45rem 0.75rem;
+    cursor: pointer;
+  }
+}
+
+.form {
+  display: grid;
+  gap: 0.78rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.rowTwo {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.field {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.fieldLabel {
+  margin: 0;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #3d5060;
+
+  span {
+    color: #ba4a4a;
+  }
+}
+
+.fieldControl {
+  font: inherit;
+  border-radius: 10px;
+  border: 1px solid #bcc9bd;
+  background: #fff;
+  padding: 0.64rem 0.7rem;
+  color: #182937;
+
+  &:focus {
+    outline: none;
+    border-color: #7d977d;
+    box-shadow: 0 0 0 3px rgba(125, 151, 125, 0.18);
+  }
+}
+
+textarea.fieldControl {
+  resize: vertical;
+}
+
+.fieldHint {
+  margin: 0;
+  color: #5a6d78;
+  font-size: 0.77rem;
+}
+
+.fileField {
+  display: grid;
+  gap: 0.45rem;
+
+  input {
+    font: inherit;
+    border-radius: 10px;
+    border: 1px solid #bcc9bd;
+    background: #fff;
+    padding: 0.64rem 0.7rem;
+
+    &:focus {
+      outline: none;
+      border-color: #7d977d;
+      box-shadow: 0 0 0 3px rgba(125, 151, 125, 0.18);
+    }
+  }
+}
+
+.previewSection {
+  border: 1px solid $color-border;
+  border-radius: 10px;
+  padding: 0.75rem;
+
+  h3 {
+    margin: 0 0 0.6rem;
+    font-size: 1rem;
+  }
+}
+
+.previewGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 0.6rem;
+}
+
+.previewItem {
+  margin: 0;
+  border: 1px solid $color-border;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: grab;
+
+  img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    display: block;
+  }
+
+  figcaption {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+    padding: 0.4rem;
+    font-size: 0.82rem;
+
+    button {
+      border: 1px solid $color-border;
+      background: #fff;
+      border-radius: 6px;
+      padding: 0.2rem 0.35rem;
+      cursor: pointer;
+      font-size: 0.78rem;
+    }
+  }
+}
+
+.previewActions {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.coverSelected {
+  border-color: $color-accent !important;
+  color: $color-accent;
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.helper {
+  margin: 0;
+  color: #5d5348;
+  font-size: 0.9rem;
+}
+
+.error {
+  margin: 0;
+  color: $color-danger;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .rowTwo {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .modal {
+    padding: 0.8rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}
+

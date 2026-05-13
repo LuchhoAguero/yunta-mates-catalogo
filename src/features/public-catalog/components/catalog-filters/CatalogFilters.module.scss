@@ -1,0 +1,139 @@
+@use "../../../../styles/variables" as *;
+
+.container {
+  margin-top: $spacing-xl;
+  background: $color-white;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  box-shadow: $shadow-sm;
+  border: 1px solid rgba(139, 158, 141, 0.12);
+}
+
+.header {
+  margin-bottom: $spacing-md;
+
+  h2 {
+    margin: 0;
+    color: $color-sage-dark;
+    font-size: 1.25rem;
+  }
+
+  p {
+    margin: $spacing-xs 0 0;
+    color: $color-gray;
+    font-size: 0.9375rem;
+  }
+}
+
+.categoryPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-sm;
+  margin-bottom: $spacing-lg;
+}
+
+.categoryPill {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-xs;
+  border-radius: $radius-full;
+  border: 1.5px solid $color-sage-light;
+  background: $color-white;
+  color: $color-sage-dark;
+  padding: $spacing-sm $spacing-md;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all $transition-fast;
+
+  &:hover {
+    border-color: $color-sage-primary;
+    background: rgba(107, 127, 110, 0.06);
+    transform: translateY(-1px);
+  }
+}
+
+.categoryPillActive {
+  background: $color-sage-primary;
+  border-color: $color-sage-primary;
+  color: $color-white;
+}
+
+.pillLabel {
+  text-transform: capitalize;
+}
+
+.pillCount {
+  min-width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: $radius-full;
+  background: rgba(255, 255, 255, 0.82);
+  color: $color-sage-dark;
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.stockToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-md;
+  cursor: pointer;
+}
+
+.stockToggleInput {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+
+  &:checked + .stockToggleSlider {
+    background: $color-sage-primary;
+
+    &::before {
+      transform: translateX(24px);
+    }
+  }
+}
+
+.stockToggleSlider {
+  width: 52px;
+  height: 28px;
+  position: relative;
+  border-radius: $radius-full;
+  background: $color-gray-light;
+  transition: all $transition-fast;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: $color-white;
+    transition: transform $transition-fast;
+    box-shadow: $shadow-sm;
+  }
+}
+
+.stockToggleLabel {
+  color: $color-black;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .container {
+    margin-top: $spacing-lg;
+    padding: $spacing-md;
+  }
+
+  .categoryPill {
+    padding: $spacing-xs $spacing-sm;
+    font-size: 0.875rem;
+  }
+}
+

@@ -1,0 +1,65 @@
+@use "../../../styles/variables" as *;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(8, 17, 28, 0.68);
+  backdrop-filter: blur(3px);
+}
+
+.modal {
+  width: min(100%, 640px);
+  max-height: calc(100dvh - 2rem);
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  border: 1px solid $color-border;
+  border-radius: 12px;
+  background: $color-surface;
+  box-shadow: 0 22px 54px rgba(9, 19, 31, 0.22);
+  overflow: hidden;
+}
+
+.size-sm {
+  width: min(100%, 460px);
+}
+
+.size-md {
+  width: min(100%, 640px);
+}
+
+.size-lg {
+  width: min(100%, 940px);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  padding: 1rem;
+  border-bottom: 1px solid rgba(204, 204, 204, 0.7);
+
+  h2 {
+    margin: 0;
+    color: $color-sage-dark;
+    font-size: 1.22rem;
+  }
+}
+
+.body {
+  overflow: auto;
+  padding: 1rem;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.55rem;
+  padding: 0.85rem 1rem;
+  border-top: 1px solid rgba(204, 204, 204, 0.7);
+  background: rgba(245, 243, 238, 0.72);
+}
